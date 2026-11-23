@@ -1,0 +1,60 @@
+
+
+.restaurantsListe   {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: white;
+  color: inherit;
+  text-decoration: none;
+ 
+}
+
+.restaurantsListe:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+}
+
+
+
+.restaurantsListe img {
+  display:block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.restaurantsListe h2 {
+  margin: 0;
+  padding: 0 0 0.4rem;
+  font-size: 1.15rem;
+}
+
+.restaurantsListe p {
+  margin: 0;
+ 
+  color: #555;
+}
+
+.listeContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+
+.restaurantsListe button {
+  flex: 0 0 auto;
+  margin-left: auto;
+  background: none;
+  color: black;
+  border: none;
+
+  
+}
+.like .heart {
+  fill: red;
+}

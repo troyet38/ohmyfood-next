@@ -1,0 +1,148 @@
+/* [project]/src/app/page.module.css [app-client] (css) */
+.page-module___8aEwW__page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-module___8aEwW__header {
+  text-align: center;
+  padding: 1rem;
+  box-shadow: 0 2px 4px #0000001a;
+}
+
+.page-module___8aEwW__location {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: 1rem;
+  background: #eaeaea;
+  color: #353535;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
+
+.page-module___8aEwW__hero {
+  text-align: center;
+  padding: 2rem 0;
+  background: #f6f6f6;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
+
+.page-module___8aEwW__heroContent {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.page-module___8aEwW__hero h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.page-module___8aEwW__hero p {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.page-module___8aEwW__cta {
+  background: linear-gradient(to bottom right, #ff79da, #9356dc);
+  color: #fff;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 25px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.page-module___8aEwW__cta:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 8px #0003;
+}
+
+.page-module___8aEwW__restaurants {
+  padding: 2rem 0;
+  background: #f6f6f6;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
+
+.page-module___8aEwW__restaurantsContent {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.page-module___8aEwW__restaurants h2 {
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+}
+
+.page-module___8aEwW__restaurantGrid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(2, minmax(0, 790px));
+  justify-content: center;
+}
+
+.page-module___8aEwW__footer {
+  background: #353535;
+  color: #fff;
+  padding: 2rem;
+  margin-top: auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.page-module___8aEwW__footerLogo {
+  filter: brightness(0) invert();
+  margin-bottom: 1rem;
+  margin-inline: 2rem;
+}
+
+.page-module___8aEwW__footer nav {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+
+.page-module___8aEwW__footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.page-module___8aEwW__footer a:hover {
+  color: #9356dc;
+}
+
+@media (width <= 1024px) {
+  .page-module___8aEwW__restaurantGrid {
+    grid-template-columns: minmax(0, 490px);
+  }
+}
+
+@media (width <= 768px) {
+  .page-module___8aEwW__restaurantGrid {
+    grid-template-columns: 1fr;
+    max-width: 490px;
+    margin: 0 auto;
+  }
+}
+
+@media (width >= 1024px) {
+  .page-module___8aEwW__hero {
+    padding: 4rem 0;
+  }
+
+  .page-module___8aEwW__hero h1 {
+    font-size: 2rem;
+  }
+}
+
+/*# sourceMappingURL=src_app_page_module_b52d8e88.css.map*/
