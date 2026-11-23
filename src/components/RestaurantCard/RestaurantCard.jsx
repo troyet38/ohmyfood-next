@@ -1,10 +1,8 @@
-import React from 'react'
 import styles from './RestaurantCard.module.css'
-import Link from 'next/link'
 import { useState } from 'react'
 
 
-function RestaurantsCard({name, image, location, slug}) {
+function RestaurantsCard({ restaurant }) {
     const [isLike,isNewLike]= useState(false)
 
     return (
@@ -13,21 +11,21 @@ function RestaurantsCard({name, image, location, slug}) {
             <article className={styles.restaurantsListe}>
                 
                 <div>
-                    <Link href={`/Restaurant/${slug}`}> 
                     
-                    <img  src={image} alt={name} />
-                    </Link>  
+                    
+                    <img  src={restaurant.image} alt={restaurant.name} />
+                     
                 </div>
 
                 <div className={styles.listeContent}>
                     
-                    <Link href={`/Restaurant/${slug}`}> 
+                   
                         <div className={styles.listText}>
-                            <h2>{name}</h2>
-                            <p>{location}</p>
+                            <h2>{restaurant.name}</h2>
+                            <p>{restaurant.location}</p>
                             </div>
                             
-                    </Link>        
+                          
                     
 
                     <button

@@ -1,6 +1,6 @@
 {
   "pages": {
-    "/Restaurant/[slug]/page": [
+    "/_not-found/page": [
       "static/chunks/node_modules_next_dist_1a6ee436._.js",
       "static/chunks/src_app_favicon_ico_mjs_79b6a596._.js",
       "static/chunks/[root of the server]__f864bfcd._.css",
@@ -24,9 +24,8 @@
       "static/chunks/src_app_layout_jsx_f0e4c1a2._.js",
       "static/chunks/node_modules_next_9a34100c._.js",
       "static/chunks/node_modules_@fortawesome_free-solid-svg-icons_index_mjs_6d4e8d45._.js",
-      "static/chunks/node_modules_react-animated-heart_dist_esm_index_5e00e84a.js",
       "static/chunks/node_modules_69fd3a8b._.js",
-      "static/chunks/src_ededce71._.js",
+      "static/chunks/src_f12fe40b._.js",
       "static/chunks/src_f87004f5._.css",
       "static/chunks/src_app_page_jsx_de88bb8e._.js",
       "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_49a6ea35._.js",

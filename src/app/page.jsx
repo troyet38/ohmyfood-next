@@ -29,10 +29,9 @@ export default function Home() {
         <div className={styles.restaurantsContent}>
           <h2>Restaurants</h2>
           <div className={styles.restaurantGrid}>
-            {restaurants.map((restaurant)=>
-              <RestaurantsCard key={restaurant.id}
-              {...restaurant} />
-            )}
+            {restaurants.map((restaurant) => (
+              <RestaurantsCard key={restaurant.id} restaurant={restaurant} />
+            ))}
             
           </div>
           
