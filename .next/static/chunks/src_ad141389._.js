@@ -167,12 +167,12 @@ function RestaurantsCard({ image, name, location, isNew = false }) {
                         alt: name
                     }, void 0, false, {
                         fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                        lineNumber: 14,
+                        lineNumber: 13,
                         columnNumber: 21
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                    lineNumber: 13,
+                    lineNumber: 12,
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -185,20 +185,20 @@ function RestaurantsCard({ image, name, location, isNew = false }) {
                                     children: name
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                                    lineNumber: 18,
+                                    lineNumber: 17,
                                     columnNumber: 25
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     children: location
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                                    lineNumber: 19,
+                                    lineNumber: 18,
                                     columnNumber: 25
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                            lineNumber: 17,
+                            lineNumber: 16,
                             columnNumber: 21
                         }, this),
                         isNew && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -206,7 +206,7 @@ function RestaurantsCard({ image, name, location, isNew = false }) {
                             children: "Nouveau"
                         }, void 0, false, {
                             fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                            lineNumber: 21,
+                            lineNumber: 20,
                             columnNumber: 31
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -228,29 +228,29 @@ function RestaurantsCard({ image, name, location, isNew = false }) {
                                     d: "M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                                    lineNumber: 39,
+                                    lineNumber: 38,
                                     columnNumber: 21
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                                lineNumber: 29,
+                                lineNumber: 28,
                                 columnNumber: 21
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                            lineNumber: 22,
+                            lineNumber: 21,
                             columnNumber: 21
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                    lineNumber: 16,
+                    lineNumber: 15,
                     columnNumber: 17
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-            lineNumber: 12,
+            lineNumber: 11,
             columnNumber: 13
         }, this)
     }, void 0, false);
