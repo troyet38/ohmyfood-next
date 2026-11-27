@@ -30,7 +30,7 @@ export default function Home() {
           <h2>Restaurants</h2>
           <div className={styles.restaurantGrid}>
             {restaurants.map((restaurant) => (
-              <RestaurantsCard key={restaurant.id} restaurant={restaurant} />
+              <RestaurantsCard key={restaurant.id} {...restaurant} />
             ))}
             
           </div>

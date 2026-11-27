@@ -148,6 +148,7 @@
 
 /* [project]/src/components/RestaurantCard/RestaurantCard.module.css [app-client] (css) */
 .RestaurantCard-module__NIR2_W__restaurantsListe {
+  position: relative;
   display: block;
   min-width: 0;
   overflow: hidden;
@@ -198,6 +199,17 @@
 
 .RestaurantCard-module__NIR2_W__like .RestaurantCard-module__NIR2_W__heart {
   fill: red;
+}
+
+.RestaurantCard-module__NIR2_W__newBadge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #99e2d0;
+  color: #1b6150;
+  padding: .5rem 1rem;
+  border-radius: 2px;
+  font-size: .875rem;
 }
 
 

@@ -1,6 +1,7 @@
 
 
 .restaurantsListe   {
+  position: relative;
   display: block;
   min-width: 0;
   overflow: hidden;
@@ -57,4 +58,14 @@
 }
 .like .heart {
   fill: red;
+}
+.newBadge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #99E2D0;
+  color: #1b6150;
+  padding: 0.5rem 1rem;
+  border-radius: 2px;
+  font-size: 0.875rem;
 }
