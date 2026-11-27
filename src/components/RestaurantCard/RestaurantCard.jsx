@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { useState } from 'react'
 
 
-function RestaurantsCard({name, image, location, slug}) {
+function RestaurantsCard({name, image, location, slug,isNew=false}) {
     const [isLike,isNewLike]= useState(false)
 
     return (
@@ -28,7 +28,7 @@ function RestaurantsCard({name, image, location, slug}) {
                             </div>
                             
                     </Link>        
-                    
+                    {isNew && <span className={styles.newBadge}>Nouveau</span>}
 
                     <button
                         type="button"

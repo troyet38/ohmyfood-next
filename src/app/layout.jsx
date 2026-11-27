@@ -1,9 +1,9 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import { Shrikhand } from "next/font/google";
-import "./globals.css";
-import "./styles.css";
+import "./Designviews/globals.css";
+import "./Designviews/styles.css";
 import Link from "next/link";
-import styles from "./layout.module.css";
+import styles from "./Designviews/layout.module.css";
 import Header from "@/components/Header/Header";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUtensils, faHandshakeAngle } from "@fortawesome/free-solid-svg-icons";
