@@ -8,7 +8,6 @@ function RestaurantsCard({image,name,location, isNew = false}) {
 
     return (
         <> 
-            
             <article className={styles.restaurantsListe}> 
                 <div>
                     <img  src={image} alt={name} />
@@ -40,16 +39,9 @@ function RestaurantsCard({image,name,location, isNew = false}) {
                     </svg>
                     </button>
                 </div>
-            </article>
-            
-            
-            
-                
-                
+            </article>               
             
         </>
-        
-
     )
 }
 
