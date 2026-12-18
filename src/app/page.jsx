@@ -5,8 +5,6 @@ import Steps from "@/components/Steps/Steps";
 import RestaurantsCard from "../components/RestaurantCard/RestaurantCard";
 import {restaurants} from '../data/restaurants.json'
 
-
-
 export default function Home() {
   return (
     <>
@@ -24,7 +22,7 @@ export default function Home() {
       </section>
 
       <Steps />
-      
+  
       <section className={styles.restaurants}>
         <div className={styles.restaurantsContent}>
           <h2>Restaurants</h2>
@@ -33,13 +31,9 @@ export default function Home() {
               <RestaurantsCard key={restaurant.id}
               {...restaurant} />
             )}
-            
           </div>
-          
         </div>
-        
       </section>
-      
     </>
   );
 }

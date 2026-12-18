@@ -9,27 +9,21 @@ function RestaurantsCard({name, image, location, slug,isNew=false}) {
 
     return (
         <>
-            
             <article className={styles.restaurantsListe}>
-                
                 <div>
                     <Link href={`/Restaurant/${slug}`}> 
                     
                     <img  src={image} alt={name} />
                     </Link>  
                 </div>
-
                 <div className={styles.listeContent}>
-                    
                     <Link href={`/Restaurant/${slug}`}> 
                         <div className={styles.listText}>
                             <h2>{name}</h2>
                             <p>{location}</p>
-                            </div>
-                            
+                            </div>    
                     </Link>        
                     {isNew && <span className={styles.newBadge}>Nouveau</span>}
-
                     <button
                         type="button"
                         className={`likeButton ${isLike ? 'liked':''}`}
@@ -55,10 +49,7 @@ function RestaurantsCard({name, image, location, slug,isNew=false}) {
                     </button>
                 </div>
             </article>
-            
         </>
-        
-
     )
 }
 
