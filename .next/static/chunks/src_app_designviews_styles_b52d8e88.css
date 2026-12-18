@@ -39,6 +39,10 @@
   position: relative;
 }
 
+.contentWrapper h1 {
+  text-align: center;
+}
+
 .menu {
   display: flex;
   flex-direction: column;

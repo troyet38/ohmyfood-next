@@ -1,8 +1,11 @@
 import MenuItem from "@/components/MenuItem/MenuItem"
+import RestaurantHeader from "@/components/RestaurantHeader/RestaurantHeader"
+
 
 export default function Restaurants({ restaurant }) {
    return(
     <>
+        
         <div className="heroImage">
             <img className="image" src={restaurant.image} alt={restaurant.name}/>
         </div>
@@ -10,7 +13,7 @@ export default function Restaurants({ restaurant }) {
                    
         <div className="mainWrapper">
             <div className="contentWrapper">
-                <h1>{restaurant.name}</h1> 
+                <RestaurantHeader name={restaurant.name} />
             
              
         

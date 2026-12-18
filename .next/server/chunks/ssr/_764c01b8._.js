@@ -117,12 +117,12 @@ function Restaurants({ restaurant }) {
                     alt: restaurant.name
                 }, void 0, false, {
                     fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                    lineNumber: 7,
+                    lineNumber: 9,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                lineNumber: 6,
+                lineNumber: 8,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -134,7 +134,7 @@ function Restaurants({ restaurant }) {
                             children: restaurant.name
                         }, void 0, false, {
                             fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                            lineNumber: 13,
+                            lineNumber: 15,
                             columnNumber: 17
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -147,7 +147,7 @@ function Restaurants({ restaurant }) {
                                             children: "ENTREES"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                                            lineNumber: 19,
+                                            lineNumber: 21,
                                             columnNumber: 25
                                         }, this),
                                         restaurant.menu.entrées.map((item, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$MenuItem$2f$MenuItem$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -155,13 +155,13 @@ function Restaurants({ restaurant }) {
                                                 index: index
                                             }, index, false, {
                                                 fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                                                lineNumber: 21,
+                                                lineNumber: 23,
                                                 columnNumber: 29
                                             }, this))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                                    lineNumber: 18,
+                                    lineNumber: 20,
                                     columnNumber: 21
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -171,7 +171,7 @@ function Restaurants({ restaurant }) {
                                             children: "PLATS"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                                            lineNumber: 26,
+                                            lineNumber: 28,
                                             columnNumber: 25
                                         }, this),
                                         restaurant.menu.plats.map((item, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$MenuItem$2f$MenuItem$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -179,13 +179,13 @@ function Restaurants({ restaurant }) {
                                                 index: index
                                             }, index, false, {
                                                 fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                                                lineNumber: 28,
+                                                lineNumber: 30,
                                                 columnNumber: 29
                                             }, this))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                                    lineNumber: 25,
+                                    lineNumber: 27,
                                     columnNumber: 21
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -195,7 +195,7 @@ function Restaurants({ restaurant }) {
                                             children: "DESSERTS"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                                            lineNumber: 33,
+                                            lineNumber: 35,
                                             columnNumber: 25
                                         }, this),
                                         restaurant.menu.desserts.map((item, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$MenuItem$2f$MenuItem$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -203,19 +203,19 @@ function Restaurants({ restaurant }) {
                                                 index: index
                                             }, index, false, {
                                                 fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                                                lineNumber: 35,
+                                                lineNumber: 37,
                                                 columnNumber: 29
                                             }, this))
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                                    lineNumber: 32,
+                                    lineNumber: 34,
                                     columnNumber: 21
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                            lineNumber: 17,
+                            lineNumber: 19,
                             columnNumber: 17
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -223,18 +223,18 @@ function Restaurants({ restaurant }) {
                             children: "Commander"
                         }, void 0, false, {
                             fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                            lineNumber: 40,
+                            lineNumber: 42,
                             columnNumber: 17
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                    lineNumber: 12,
+                    lineNumber: 14,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/Restaurant/Restaurant.jsx",
-                lineNumber: 11,
+                lineNumber: 13,
                 columnNumber: 9
             }, this)
         ]

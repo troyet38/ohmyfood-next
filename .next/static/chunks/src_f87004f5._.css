@@ -197,8 +197,26 @@
   border: none;
 }
 
+.RestaurantCard-module__NIR2_W__likeButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+}
+
+.RestaurantCard-module__NIR2_W__heartIcon {
+  width: 24px;
+  height: 24px;
+  color: #353535;
+  transition: color .2s, fill .2s;
+}
+
 .RestaurantCard-module__NIR2_W__like .RestaurantCard-module__NIR2_W__heart {
-  fill: red;
+  fill: #0000;
 }
 
 .RestaurantCard-module__NIR2_W__newBadge {

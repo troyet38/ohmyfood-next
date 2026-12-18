@@ -120,7 +120,9 @@ var { g: global, __dirname } = __turbopack_context__;
 {
 __turbopack_context__.v({
   "heart": "RestaurantCard-module__NIR2_W__heart",
+  "heartIcon": "RestaurantCard-module__NIR2_W__heartIcon",
   "like": "RestaurantCard-module__NIR2_W__like",
+  "likeButton": "RestaurantCard-module__NIR2_W__likeButton",
   "listeContent": "RestaurantCard-module__NIR2_W__listeContent",
   "newBadge": "RestaurantCard-module__NIR2_W__newBadge",
   "restaurantsListe": "RestaurantCard-module__NIR2_W__restaurantsListe",
@@ -213,27 +215,61 @@ function RestaurantsCard({ name, image, location, slug, isNew = false }) {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                             type: "button",
-                            className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$RestaurantCard$2f$RestaurantCard$2e$module$2e$css__$5b$app$2d$ssr$5d$__$28$css__module$29$__["default"].likeButton} ${isLike ? __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$RestaurantCard$2f$RestaurantCard$2e$module$2e$css__$5b$app$2d$ssr$5d$__$28$css__module$29$__["default"].like : ''}`,
+                            className: `likeButton ${isLike ? 'liked' : ''}`,
                             onClick: ()=>isNewLike(!isLike),
                             "aria-label": isLike ? 'Retirer des favoris' : 'Ajouter aux favoris',
                             "aria-pressed": isLike,
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                 viewBox: "0 0 24 24",
-                                width: "24",
-                                height: "24",
-                                fill: isLike ? 'currentColor' : 'none',
+                                fill: isLike ? "url(#gradient)" : "none",
                                 stroke: "currentColor",
                                 strokeWidth: "2",
-                                "aria-hidden": "true",
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$RestaurantCard$2f$RestaurantCard$2e$module$2e$css__$5b$app$2d$ssr$5d$__$28$css__module$29$__["default"].heart,
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
-                                    d: "M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
-                                    lineNumber: 50,
-                                    columnNumber: 29
-                                }, this)
-                            }, void 0, false, {
+                                className: "heartIcon",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("defs", {
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("linearGradient", {
+                                            id: "gradient",
+                                            x1: "0%",
+                                            y1: "0%",
+                                            x2: "100%",
+                                            y2: "100%",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
+                                                    offset: "0%",
+                                                    stopColor: "#FF79DA"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
+                                                    lineNumber: 49,
+                                                    columnNumber: 37
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
+                                                    offset: "100%",
+                                                    stopColor: "#9356DC"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
+                                                    lineNumber: 50,
+                                                    columnNumber: 37
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
+                                            lineNumber: 48,
+                                            columnNumber: 33
+                                        }, this)
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
+                                        lineNumber: 47,
+                                        columnNumber: 29
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                                        d: "M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
+                                        lineNumber: 53,
+                                        columnNumber: 29
+                                    }, this)
+                                ]
+                            }, void 0, true, {
                                 fileName: "[project]/src/components/RestaurantCard/RestaurantCard.jsx",
                                 lineNumber: 40,
                                 columnNumber: 25
