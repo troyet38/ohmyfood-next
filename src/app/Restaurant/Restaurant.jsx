@@ -12,9 +12,6 @@ export default function Restaurants({ restaurant }) {
         <div className="mainWrapper">
             <div className="contentWrapper">
                 <RestaurantHeader name={restaurant.name} />
-            
-             
-        
                 <div className="menu">
                     <section>
                         <h3 className="sectionTitle">ENTREES</h3>
